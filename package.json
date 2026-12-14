@@ -9,10 +9,10 @@
     "server": "hexo server"
   },
   "hexo": {
-    "version": "8.1.1"
+    "version": "8.1.2"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "hexo": "^8.1.2",
     "hexo-easy-tags-plugin": "^1.1.0",
     "hexo-filter-mermaid-diagrams": "^1.0.5",
@@ -23,8 +23,7 @@
     "hexo-generator-tag": "^2.0.0",
     "hexo-post-link": "^1.0.0",
     "hexo-renderer-ejs": "^2.0.0",
-    "hexo-renderer-kramed": "^0.1.4",
-    "hexo-renderer-markdown-it": "^7.1.1",
+    "hexo-renderer-markdown-it": "file:vendor/hexo-renderer-markdown-it",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
     "hexo-theme-fluid": "^1.9.9",
@@ -36,6 +35,9 @@
     },
     "highlight.js": "$highlight.js",
     "striptags": "^3.2.0",
-    "cross-spawn": "$cross-spawn"
+    "cross-spawn": "$cross-spawn",
+    "stylus": {
+      "glob": "^14.0.6"
+    }
   }
 }
